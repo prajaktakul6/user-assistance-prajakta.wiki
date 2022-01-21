@@ -1,10 +1,10 @@
 Welcome to the user-assistance-prajakta wiki!
 
-# My First Topic
-
 Table of Content
-Title(# My First Topic)
-Subtitle(# Subtitle)
+1. [Title](#My-First-Topic)
+1. [Subtitle](#Subtitle)
+
+# My First Topic
 
 ## Subtitle
 This is my first documentation.
