@@ -14,7 +14,7 @@ Ensure that the Calculator app is installed in phone.
 1. Unlock your iPhone.
 1. Open the Calculator app.
 1. Enter the first number.
-1. Tap operator **+** for adding, **-** for subtraction, ***** for multiplication, or **/** for division.
+1. Tap operator **+** for adding, **-** for subtraction, * for multiplication, or **/** for division.
 1. Enter the another number.   
    **Note**: Tap **C** button to delete the entered value.
 1. Tap the **=** button.
