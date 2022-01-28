@@ -7,11 +7,16 @@
    Note: Update the Alexa app if you have an existing one.
 ## Steps
    1. Plug-in the Echo device in a working socket.
-   1. Open the Alexa app.
+   1. Open the **Alexa** app.
    1. Tap More button located at the right bottom of the screen.
    1. Select **Add a Device**.
    1. Select **Amazon Echo**.
-   1. Agree the terms and conditions by selecting Echo, Echo Dot, 
+   1. Agree the terms and conditions by selecting **Echo, Echo Dot, Echo Plus and more**.
+   1. Answer the questions and follow instructions shown on the screen.
+## Result
+   You will be able to give commands to Alexa.
+## Example
+   Alexa plays a song for you if you say "Alexa, play a song for me!"
    
 
    
