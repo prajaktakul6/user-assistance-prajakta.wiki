@@ -1,5 +1,5 @@
 ## Summary
-In this section, you will find the steps on performing following operations.
+In this section, you will find the steps on performing the following operations.
 * Add numbers
 * Subtract numbers
 * Multiply numbers
