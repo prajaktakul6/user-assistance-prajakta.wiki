@@ -1,10 +1,12 @@
-# Setting up the Amazon Echo (4th generation)
 # Table of Contents
+1.   [Title of the document](#Setting-up-the-Amazon-Echo-(4th-generation))
 1.   [Overview](#Overview)
 1.   [Prerequisites](#Prerequisites)
 1.   [Steps](#Steps)
 1.   [Result](#Result)
 1.   [Example](#Example)
+
+# Setting up the Amazon Echo (4th generation)
 
 ## Overview 
   Amazon Echo is one of the best speakers in the market which is integrated with the user assistance feature called Alexa.
