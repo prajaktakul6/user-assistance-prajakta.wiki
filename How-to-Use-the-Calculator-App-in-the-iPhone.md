@@ -5,7 +5,7 @@ In this section, you will find the steps on performing the following operations.
 * Multiply numbers
 * Divide numbers
 
-![This is Calculator](https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Screen%20Shot%202022-01-24%20at%209.21.25%20PM.png)
+<img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Screen%20Shot%202022-01-24%20at%209.21.25%20PM.png width="200">
 
 ## Prerequisites
 Ensure that the Calculator app is installed in phone.
