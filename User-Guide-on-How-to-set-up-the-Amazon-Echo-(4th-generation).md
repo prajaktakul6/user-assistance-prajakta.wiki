@@ -1,4 +1,11 @@
 # Setting up the Amazon Echo (4th generation)
+# Table of Contents
+1.   [Overview](#Overview)
+1.   [Prerequisites](#Prerequisites)
+1.   [Steps](#Steps)
+1.   [Result](#Result)
+1.   [Example](#Example)
+
 ## Overview 
   Amazon Echo is one of the best speakers in the market which is integrated with the user assistance feature called Alexa.
   In this topic, you can find the steps on how to setup the Amazon Echo Dot device.
