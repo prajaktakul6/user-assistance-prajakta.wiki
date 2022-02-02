@@ -7,12 +7,6 @@ In this section, you will find the steps on performing the following operations.
 * Multiply numbers
 * Divide numbers
 
-### Calculator buttons and their meanings
-Here you will find the information on the types of buttons a calculator has and what their meaning is.
-
-|--Button--|--Meaning--|
-
-
 <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Screen%20Shot%202022-01-24%20at%209.21.25%20PM.png width="200">
 
 ## Prerequisites
