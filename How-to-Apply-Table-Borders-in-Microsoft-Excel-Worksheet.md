@@ -10,7 +10,7 @@ This section describes the steps to apply the table borders.
 
    <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Applying%20borders%20in%20Excel.png width=200>
 
-  It gives you various border options to choose.
+   It gives you various border options to choose.
 1. Click your desired option.
    Borders will appear on the table.
    Note: You can use the last selected border type by just clicking on the Borders button.
@@ -21,6 +21,6 @@ Following the above steps will result into table with the borders of your choice
 ## Example
 1. Select the cells range.
 1. Go to the ribbon.
-1. Under the Home tab, click Borders button.
+1. Under the **Home** tab, click Borders <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Applying%20borders%20in%20Excel.png width=200> button.
 1. Select All Borders button to apply all borders to the selected range of cells.
 
