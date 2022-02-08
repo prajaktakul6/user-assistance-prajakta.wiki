@@ -23,7 +23,7 @@
    1. Agree the terms and conditions by selecting **Echo, Echo Dot, Echo Plus and more**.
    1. Answer the questions and follow instructions shown on the screen.
 ## Result
-   You will be able to give commands to Alexa.
+   You can give commands to Alexa.
 ## Example
    Alexa plays a song for you if you say "Alexa, play a song for me!"
    
