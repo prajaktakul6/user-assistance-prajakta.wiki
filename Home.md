@@ -13,7 +13,7 @@ This is my first documentation.
 |--|--|--|
 |Text|Text|Text|
 
-![This is Tech writing image](https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Technical-Writing.png)
+<img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Technical-Writing.png width=100>
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
