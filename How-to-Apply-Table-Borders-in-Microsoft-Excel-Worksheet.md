@@ -19,7 +19,7 @@ This section describes the steps to apply the table borders.
 Following the above steps will result into table with the borders of your choice.
 
 ## Example
-1. Select the cells range.
+1. Select the cell range.
 1. Go to the ribbon.
 1. Under the **Home** tab, click <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Borders%20arrow.png 
    width=30> button.
