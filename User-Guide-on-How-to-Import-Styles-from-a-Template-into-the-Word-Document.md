@@ -16,7 +16,11 @@
 
 1. Click **Organizer**.
 
+   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Organizer4.png width = 200>
+
 1. Select the template from **Styles available in:** drop-down.
+   
+   
 
 1. Select one or more styles and click Copy button.
 
