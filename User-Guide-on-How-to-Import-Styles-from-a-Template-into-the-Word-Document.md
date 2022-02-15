@@ -1,0 +1,20 @@
+# Importing Styles from a Template into the Word Document
+
+## Overview
+
+## Steps
+1. Go to the Tools and click Templates and add-ins.
+
+1. Click the **Attach** button.
+
+1. Navigate to the template(dotx/dotm) file and click **Open**.
+
+1. Click **Organizer**.
+
+1. Select the template from **Styles available in:** drop-down.
+
+1. Select one or more styles and click Copy button.
+
+1. Click Close.
+   The selected styles are added to the document and will be available to new documents made using that template.
+
