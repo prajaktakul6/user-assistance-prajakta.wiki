@@ -4,6 +4,8 @@
    A mobile robot is a machine controlled by software that use sensors and other technology to identify its surroundings and move around its 
    environment. Mobile robots function using a combination of artificial intelligence (AI) and physical robotic elements, such as wheels, 
    tracks and legs.
+
+   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Robot.jpeg width=200>
    
 ### Types of Mobile Robots
    The different devices that can classify a mobile robot include:
@@ -31,4 +33,3 @@
   * Educational playin
     The best idea tool for help to teach teaching concepts in robotics, science, art, and technology to young kinds and 
     then develop their creativity ability.
-    
