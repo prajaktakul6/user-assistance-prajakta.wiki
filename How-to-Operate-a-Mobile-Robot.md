@@ -13,10 +13,7 @@
    * tracks
    * wheels
 
-### Controlling Mobile Robots 
-   There are many different ways to communicate with a robot. Robots are most often controlled using a tether (wired), wirelessly or autonomously. 
-
-## Moving a Remote Control Robot Toy
+## Move a Remote Control Robot Toy
   * Gesture Control & Remote Control Robot Toy 
     The robot toys for kids can be controlled with gestures or an infrared remote controller. 
     You can use gestures to come and go, turn left and right. 
