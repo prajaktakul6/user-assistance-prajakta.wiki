@@ -27,9 +27,9 @@
     The robot toy combined with 18 gorgeous light effect in the eyes and changeable expressions, it can fully engage the enthusiasm of 
     children to play.
  *  Programmable RC Robot Toy
-    Press the program button and then the key in a series of action, like step forward, turn left, turn right, etc. 
-    Press the program button again and the smart robot toy will repeat the recorded action one by one. 
-    This remote control robot toy for kids can make 50 actions, developing children’s imagination and creativity.
-  * Educational playin
+    1. Press the program button and then the key in a series of action, like step forward, turn left, turn right, etc. 
+    1. Press the program button again and the smart robot toy will repeat the recorded action one by one. 
+       This remote control robot toy for kids can make 50 actions, developing children’s imagination and creativity.
+  * Educational playing
     The best idea tool for help to teach teaching concepts in robotics, science, art, and technology to young kinds and 
     then develop their creativity ability.
