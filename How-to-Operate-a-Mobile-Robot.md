@@ -31,5 +31,6 @@
     1. Press the program button again and the smart robot toy will repeat the recorded action one by one. 
        This remote control robot toy for kids can make 50 actions, developing children’s imagination and creativity.
   * Educational playing
-    The best idea tool for help to teach teaching concepts in robotics, science, art, and technology to young kinds and 
+
+    The best tool for teaching concepts in robotics, science, art, and technology to young kinds and 
     then develop their creativity ability.
