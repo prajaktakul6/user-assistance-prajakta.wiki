@@ -1,4 +1,4 @@
-# Applying Table Borders in Microsoft Excel Worksheet
+# Apply Table Borders in Microsoft Excel Worksheet
 
 ## Overview
 Microsoft Excel is a spreadsheet software which is used to calculate, analyze, and maintain data in the form of tables.
