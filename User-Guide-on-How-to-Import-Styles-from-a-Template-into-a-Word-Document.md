@@ -9,11 +9,11 @@
 ## Steps
 1. Go to the Tools and click Templates and add-ins.
    
-   <img src= https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp1.png width=250>
+   <img src= https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp1.png width=200>
 
 1. Click the **Attach** button.
    
-   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp2.png width = 300>
+   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp2.png width = 200>
 
 1. Navigate to the template(dotx/dotm) file and click **Open**.
    
@@ -21,7 +21,7 @@
 
 1. Click **Organizer**.
 
-   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp4.png width=300>
+   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp4.png width=200>
 
 1. Select the template from **Styles available in:** drop-down.
    
