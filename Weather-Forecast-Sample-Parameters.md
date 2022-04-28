@@ -1,4 +1,4 @@
-This is a Weather Forecast Example Using JSON 
+These are weather forecast sample parameters
 
 |Element|Description|Type|Notes|Required|
 |-------|-----------|----|-----|--------|
