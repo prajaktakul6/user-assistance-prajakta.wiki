@@ -10,30 +10,30 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
    ii. Hit Enter or click the search icon.
 
 3. Select the Item:<br>
-   Browse through the search results and click the item you’re interested in to view more details.
+   i. Browse through the search results and click the item you’re interested in to view more details.
 
 4. Choose Your Preferences:<br>
    i. On the item’s page, select any options such as size, color, or quantity if applicable.<br>
    ii. Click the “Add to Cart” button. If you want to purchase it immediately, click “Buy Now” instead.
 
 5.  View Cart and Proceed to Checkout:<br>
-    If you clicked Add to Cart, go to your cart by clicking the cart icon at the top right corner of the page.<br>
-    Review your items and click on Proceed to checkout.
+    i. If you clicked Add to Cart, go to your cart by clicking the cart icon at the top right corner of the page.<br>
+    ii. Review your items and click on Proceed to checkout.
 
 7. Enter Shipping Information:<br>
    If this is your first purchase, you’ll need to enter your shipping address. If you’ve ordered before, you can select a saved address.
 
 8. Choose a Shipping Method:<br>
-   Select the shipping option you'd prefer (e.g., standard, expedited). Amazon often provides estimated delivery times for each option.
+   i. Select the shipping option you'd prefer (e.g., standard, expedited). Amazon often provides estimated delivery times for each option.
 
 9. Enter Payment Information:<br>
-   Provide your payment details. <br>
-   You can use a credit/debit card or other payment methods accepted by Amazon.
-   You might also have the option to use Amazon gift cards or store credit.
+   i. Provide your payment details. <br>
+      You can use a credit/debit card or other payment methods accepted by Amazon.
+      You might also have the option to use Amazon gift cards or store credit.
 
 10. Review and Place Your Order:<br>
-    Review your order details, including the shipping address and payment method.<br>
-    If everything looks correct, click Place your order.
+    i. Review your order details, including the shipping address and payment method.<br>
+    ii. If everything looks correct, click Place your order.
 
 11. Confirmation:<br>
     You’ll receive an order confirmation on the screen and via email. Amazon will send you updates on the status of your shipment. <br>
