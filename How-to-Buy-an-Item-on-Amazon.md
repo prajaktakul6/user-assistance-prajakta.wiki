@@ -27,8 +27,9 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
    Select the shipping option you'd prefer (e.g., standard, expedited). Amazon often provides estimated delivery times for each option.
 
 9. Enter Payment Information:<br>
-   i. Provide your payment details. You can use a credit/debit card or other payment methods accepted by Amazon.
-      You might also have the option to use Amazon gift cards or store credit.
+   Provide your payment details. <br>
+   You can use a credit/debit card or other payment methods accepted by Amazon.
+   You might also have the option to use Amazon gift cards or store credit.
 
 10. Review and Place Your Order:<br>
     Review your order details, including the shipping address and payment method.<br>
