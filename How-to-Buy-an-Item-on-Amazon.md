@@ -30,10 +30,10 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
    i. Provide your payment details. You can use a credit/debit card or other payment methods accepted by Amazon.
       You might also have the option to use Amazon gift cards or store credit.
 
-10. Review and Place Your Order:<br>
+10. Review and Place Your Order<br>
     Review your order details, including the shipping address and payment method.<br>
     If everything looks correct, click Place your order.
 
-11. Confirmation:
+11. Confirmation<br>
     You’ll receive an order confirmation on the screen and via email. Amazon will send you updates on the status of your shipment. <br>
     If you encounter any issues or have specific questions about the item, Amazon’s customer service is available to assist you.
