@@ -1,5 +1,3 @@
-# Write documentation in the wiki section of a GitHub project
-
 ## Overview
    GitHub is a leading web-based hosting service for version control for your development code and documentation. This guide is for all 
    the developers and IT geeks.
