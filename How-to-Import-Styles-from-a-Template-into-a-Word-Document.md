@@ -1,9 +1,9 @@
 # Import Styles from a Template into the Word Document
   
 ## Overview
-   Microsoft Office provides a feature of importing the desired template of your brand and copy the styles from the template to the 
+   Microsoft Office provides a feature for importing the desired template of your brand and copying the styles from the template to the 
    documents or vice versa.
-   In this section, you will find the steps on how to import the Brochure template in a Word document and copying the styles. 
+   In this section, you will find the steps on how to import the Brochure template into a Word document and copy the styles. 
    document.
 
 ## Steps
@@ -38,5 +38,5 @@
    The selected styles are added to the document and will be available to new documents made using that template.
 
 ## Result
-   After following the instructions shown on the "Steps" section, you will be able to import any required template and copy the 
-   styles into the word document.
+   After following the instructions shown in the "Steps" section, you will be able to import any required template and copy the 
+   styles into the Word document.
