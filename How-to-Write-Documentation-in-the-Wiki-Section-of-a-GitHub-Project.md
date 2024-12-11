@@ -3,7 +3,7 @@
    the developers and IT geeks.
 
 ## Task
-   Writing in the **Wiki** section
+   Writing in the Wiki section
 
 ## Prerequisites
    You need to create an account in GitHub and create a new repository.
