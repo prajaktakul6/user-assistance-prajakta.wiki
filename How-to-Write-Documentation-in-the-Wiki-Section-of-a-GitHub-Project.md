@@ -11,7 +11,7 @@
 ## Steps
    1. Choose the repository where you want to create your first Wiki page.
    1. Click the **Wiki** section.
-   1. Click the **Create the first page**.
+   1. Click the **Create the first page** button.
    1. In the first text field you can type the name of your page.
    1. Write down the documentation in the big text field under the filters.
    1. Click the **Save Page** button.
