@@ -1,5 +1,3 @@
-# Import Styles from a Template into the Word Document
-  
 ## Overview
    Microsoft Office provides a feature for importing the desired template of your brand and copying the styles from the template to the 
    documents or vice versa.
