@@ -41,7 +41,7 @@ a. Connect the diagnostic scanner to the vehicle’s OBD-II port.
 
 b. Launch Tesla’s in-house diagnostic software. 
 
-   Navigate to **Calibration Settings** > **Door Sensors**.
+   i. Navigate to **Calibration Settings** > **Door Sensors**.
 
 c. Follow the on-screen instructions to recalibrate the sensor:
 
