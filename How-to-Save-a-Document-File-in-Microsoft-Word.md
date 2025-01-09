@@ -1,15 +1,15 @@
 Saving your document in Microsoft Word ensures that your work is preserved and can be accessed and edited later. 
-Here’s a step-by-step guide on how to save your document in Microsoft Word:
+This document walks you through a step-by-step guide on how to save your document in Microsoft Word.
 
 ### Step 1: Open Microsoft Word
 
-Launch Microsoft Word on your computer. You can do this by clicking on the Word icon on your desktop or finding it in your list of installed programs.
+Click the Word icon on your desktop to launch the Microsoft Word app.
 
 ### Step 2: Create or Open a Document
 
-Either create a new document by selecting “Blank Document” or open an existing document by clicking **Open** and navigating to the file location on your computer.
+Either create a new document by selecting Blank Document or open an existing document by clicking **Open** and navigating to the file location on your computer.
 
-Update your document. Add text, images, charts, or any other content you require.
+Update the document. Add text, images, charts, or any other content.
 
 ### Step 3: Save Your Document
 
