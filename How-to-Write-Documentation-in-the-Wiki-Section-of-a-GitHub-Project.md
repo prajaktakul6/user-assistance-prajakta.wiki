@@ -33,37 +33,38 @@
 
  - **Headings:** Use `#` for top-level headings and additional `#` for subheadings.
 
-Example:
-```
-# Main Heading
-## Subheading
-### Sub-subheading
-```
+   Example:
+   ```
+   # Main Heading
+   ## Subheading
+   ### Sub-subheading
+   ```
 
  - **Lists:** Use `-` for bullet points or numbers for ordered lists.
 
-Example:
-```
-- Item 1
-- Item 2
-1. First item
-2. Second item
-```
+   Example:
+   ```
+   - Item 1
+   - Item 2
+   1. First item
+   2. Second item
+   ```
 
-- **Links:** Create hyperlinks using [link text](URL).
+ - **Links:** Create hyperlinks using [link text](URL).
 
-Example:
-```
-[Visit GitHub](https://github.com)
-```
+   Example:
+   ```
+   [Visit GitHub](https://github.com)
+   ```
+ 
 - **Code Blocks:** Use triple backticks for code snippets.
 
-Example:
+  Example:
 
-```
-def example_function():
-    print("Hello, World!")
-```
+   ```
+   def example_function():
+      print("Hello, World!")
+   ```
 
 ### Step 4: Save and Preview the Page
 
