@@ -9,11 +9,9 @@ Launch Microsoft Word on your computer. You can do this by clicking on the Word 
 
 Either create a new document by selecting “Blank Document” or open an existing document by clicking **Open** and navigating to the file location on your computer.
 
-### Step 3: Make Necessary Edits
+Update your document. Add text, images, charts, or any other content you require.
 
-Edit your document as needed. Add text, images, charts, or any other content you require.
-
-### Step 4: Save Your Document
+### Step 3: Save Your Document
 
 Once you’re satisfied with your document, it’s time to save it. To save it, follow these steps:
 
@@ -28,11 +26,11 @@ c. Enter a name for your document in the File name field. Choose a name that is 
 d. Select the file format you want to save your document in. The default format is usually “.docx,” which is compatible with most versions of Microsoft Word. However, you can also choose other formats such as “.pdf” or “.doc” depending on your needs.
 Once you’ve selected the location, name, and format for your document, click “Save” to save your document.
 
-### Step 5: Confirm Your Document is Saved
+### Step 4: Confirm Your Document is Saved
 
 After clicking “Save,” Microsoft Word will save your document to the location you specified. To confirm that your document has been saved successfully, look for the document’s name in the title bar at the top of the Word window. You should also see a message indicating that the document has been saved.
 
-### Step 6: Close Microsoft Word
+### Step 5: Close Microsoft Word
 
 Once you have saved your document, you can close Microsoft Word by clicking on the “X” button in the top-right corner of the window. Your document will be ready for you to access and edit again whenever you need it.
 
