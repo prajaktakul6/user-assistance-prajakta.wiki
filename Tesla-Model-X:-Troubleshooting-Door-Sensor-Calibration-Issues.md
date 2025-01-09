@@ -13,7 +13,8 @@ Mechanical Tools: Torque wrench, screwdriver set.
 
 Safety Equipment: Gloves, safety glasses.
 
-Ensure the vehicle is parked on a level surface, powered off, and in a safe, ventilated workspace.
+> ## Note: 
+> Ensure the vehicle is parked on a level surface, powered off, and in a safe, ventilated workspace.
 
 ## Step-by-Step Troubleshooting Guide
 
