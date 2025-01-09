@@ -18,7 +18,7 @@ Door sensor calibration issues can result in inaccurate readings, leading to ope
 
 ## Step-by-Step Troubleshooting Guide
 
-Step 1: Verify the Issue
+### Step 1: Verify the Issue
 
 a. Access the vehicle’s touchscreen and open the Diagnostics interface.
 
@@ -26,7 +26,7 @@ b. Select the Sensor Calibration Test from the diagnostics menu.
 
 c. Record any error codes or warnings displayed during the test.
 
-Step 2: Inspect the Sensors
+### Step 2: Inspect the Sensors
 
 a. Open the affected door and visually inspect the sensor housing for:
 
@@ -36,7 +36,7 @@ a. Open the affected door and visually inspect the sensor housing for:
 
 b. Use a clean, lint-free cloth to gently clean the sensor area if debris is present.
 
-Step 3: Recalibrate the Sensor
+### Step 3: Recalibrate the Sensor
 
 a. Connect the diagnostic scanner to the vehicle’s OBD-II port.
 
@@ -52,7 +52,7 @@ c. Follow the on-screen instructions to recalibrate the sensor:
 
    iii. Wait for the software to confirm successful recalibration.
 
-Step 4: Test Vehicle Functionality
+### Step 4: Test Vehicle Functionality
 
 a. Open and close the door several times to ensure smooth operation.
 
