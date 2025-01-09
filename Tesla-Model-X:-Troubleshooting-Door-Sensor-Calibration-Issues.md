@@ -30,8 +30,8 @@ c. Record any error codes or warnings displayed during the test.
 
 a. Open the affected door and visually inspect the sensor housing for:
 
-   i. Misalignment or dislodged components.
-  ii. Debris, dust, or physical damage.
+   - Misalignment or dislodged components.
+   - Debris, dust, or physical damage.
 
 b. Use a clean, lint-free cloth to gently clean the sensor area if debris is present.
 
