@@ -32,6 +32,6 @@ After clicking Save, Microsoft Word will save your document to the location you 
 
 ### Step 5: Close Microsoft Word
 
-Once you have saved your document, you can close Microsoft Word by clicking on the “X” button in the top-right corner of the window. Your document will be ready for you to access and edit again whenever you need it.
+Once you have saved your document, you can close Microsoft Word by clicking the close button in the top-right corner of the window. Your document will be ready for you to access and edit again whenever you need it.
 
 That’s it! You have successfully saved your document in Microsoft Word. Remember to save your work regularly to avoid losing any changes and to ensure that your documents are always up to date.
