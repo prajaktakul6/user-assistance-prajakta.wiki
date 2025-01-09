@@ -14,7 +14,7 @@ Audience: Tesla vehicle owners and technicians assisting users with app-related 
 
 ## Step-by-Step Guide
 
-Step 1: Access Charging Settings
+### Step 1: Access Charging Settings
 
 &nbsp;&nbsp;&nbsp;a. Open the Tesla mobile app on your smartphone.
 
@@ -22,7 +22,7 @@ Step 1: Access Charging Settings
 
 &nbsp;&nbsp;&nbsp;c. Tap on Charging to access the charging settings interface.
 
-Step 2: Set the Charging Limit
+### Step 2: Set the Charging Limit
 
 &nbsp;&nbsp;&nbsp;a. Adjust the charging limit slider to set the desired battery percentage:
 
@@ -32,7 +32,7 @@ Step 2: Set the Charging Limit
 
 &nbsp;&nbsp;&nbsp;d. Tap Save to confirm your settings.
 
-Step 3: Schedule Charging
+### Step 3: Schedule Charging
 
 &nbsp;&nbsp;&nbsp;a. Tap on Scheduled Charging to define a charging schedule.
 
