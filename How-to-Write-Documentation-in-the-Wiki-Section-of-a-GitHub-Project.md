@@ -29,7 +29,7 @@
 
 ### Step 3: Format Content Using Markdown
 
-&nbsp;&nbsp;&nbsp;a. Use the following Markdown syntax for common formatting needs:
+&nbsp;&nbsp;a. Use the following Markdown syntax for common formatting needs:
 
  - **Headings:** Use `#` for top-level headings and additional `#` for subheadings.
 
