@@ -2,7 +2,7 @@
 
 Door sensor calibration issues can result in inaccurate readings, leading to operational inefficiencies and potential safety concerns. This guide provides step-by-step instructions for Tesla technicians to diagnose and resolve calibration problems in Model X door sensors.
 
-**Audience:** Tesla service technicians at global service centers.
+**Audience:** Tesla service technicians at global service centers.<br>
 **Goal:** Ensure accurate sensor calibration to maintain optimal door functionality.
 
 ## Tools and Requirements
@@ -30,9 +30,9 @@ c. Record any error codes or warnings displayed during the test.
 
 a. Open the affected door and visually inspect the sensor housing for:
 
-   i. Misalignment or dislodged components.
+     i. Misalignment or dislodged components.
 
-   ii. Debris, dust, or physical damage.
+     ii. Debris, dust, or physical damage.
 
 b. Use a clean, lint-free cloth to gently clean the sensor area if debris is present.
 
