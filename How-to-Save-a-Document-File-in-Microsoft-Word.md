@@ -15,7 +15,7 @@ Update the document. Add text, images, charts, or any other content.
 
 Once you’re satisfied with your document, it’s time to save it. To save it, follow these steps:
 
-a. Click the “File” tab located in the top-left corner of the screen. This opens up the File menu.
+a. Click the File tab located in the top-left corner of the screen. This opens up the File menu.
 From the File menu, select Save As or Save if you are saving the document for the first time.
 If you select Save As, a dialog box appears. If you select Save, you get a prompt to choose a location and name for your document.
 
