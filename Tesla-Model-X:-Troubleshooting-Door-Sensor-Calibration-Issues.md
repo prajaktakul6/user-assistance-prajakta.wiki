@@ -2,16 +2,16 @@
 
 Door sensor calibration issues can result in inaccurate readings, leading to operational inefficiencies and potential safety concerns. This guide provides step-by-step instructions for Tesla technicians to diagnose and resolve calibration problems in Model X door sensors.
 
-Audience: Tesla service technicians at global service centers.
-Goal: Ensure accurate sensor calibration to maintain optimal door functionality.
+**Audience:** Tesla service technicians at global service centers.
+**Goal:** Ensure accurate sensor calibration to maintain optimal door functionality.
 
 ## Tools and Requirements
 
-Diagnostic Tools: Tesla in-house software, and diagnostic scanner.
+**Diagnostic Tools:** Tesla in-house software, and diagnostic scanner.
 
-Mechanical Tools: Torque wrench, screwdriver set.
+**Mechanical Tools:** Torque wrench, screwdriver set.
 
-Safety Equipment: Gloves, safety glasses.
+**Safety Equipment:** Gloves, safety glasses.
 
 > ## Note: 
 > Ensure the vehicle is parked on a level surface, powered off, and in a safe, ventilated workspace.
@@ -30,9 +30,9 @@ Step 2: Inspect the Sensors
 
 a. Open the affected door and visually inspect the sensor housing for:
 
-   Misalignment or dislodged components.
+   i. Misalignment or dislodged components.
 
-   Debris, dust, or physical damage.
+   ii. Debris, dust, or physical damage.
 
 b. Use a clean, lint-free cloth to gently clean the sensor area if debris is present.
 
@@ -64,23 +64,23 @@ c. Document the test results in the Tesla service record system.
 
 ### Recalibration Fails:
 
-a. Verify that the vehicle firmware is up to date. Update as needed using Tesla’s firmware update tool.
+1. Verify that the vehicle firmware is up to date. Update as needed using Tesla’s firmware update tool.
 
-b. Inspect wiring connections for any loose or damaged cables.
+2. Inspect wiring connections for any loose or damaged cables.
 
 ### Persistent Issues:
 
-a. Replace the affected sensor module using the Door Sensor Replacement Guide.
+1. Replace the affected sensor module using the Door Sensor Replacement Guide.
 
-b. Contact Tesla’s technical support team for advanced diagnostics.
+2. Contact Tesla’s technical support team for advanced diagnostics.
 
 ## Maintenance Notes
 
-a. Regular Cleaning: During routine maintenance, clean door sensors with a non-abrasive cloth.
+**Regular Cleaning:** During routine maintenance, clean door sensors with a non-abrasive cloth.
 
-b. Scheduled Inspections: Check sensor alignment and functionality every 12 months or 15,000 miles.
+**Scheduled Inspections:** Check sensor alignment and functionality every 12 months or 15,000 miles.
 
-Documentation: Log all repairs and calibrations in the Tesla service system for tracking and warranty purposes.
+**Documentation:** Log all repairs and calibrations in the Tesla service system for tracking and warranty purposes.
 
 ## Support and Escalation
 
