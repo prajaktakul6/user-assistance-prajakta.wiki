@@ -31,18 +31,18 @@
 
 &nbsp;&nbsp;&nbsp;a. Use the following Markdown syntax for common formatting needs:
 
- - Headings: Use `#` for top-level headings and additional `#` for subheadings.
+ - **Headings:** Use `#` for top-level headings and additional `#` for subheadings.
 
-#### Example:
+Example:
 ```
 # Main Heading
 ## Subheading
 ### Sub-subheading
 ```
 
-- Lists: Use `-` for bullet points or numbers for ordered lists.
+ - **Lists:** Use `-` for bullet points or numbers for ordered lists.
 
-#### Example:
+Example:
 ```
 - Item 1
 - Item 2
@@ -50,13 +50,13 @@
 2. Second item
 ```
 
-- Links: Create hyperlinks using [link text](URL).
+- **Links:** Create hyperlinks using [link text](URL).
 
 #### Example:
 
 [Visit GitHub](https://github.com)
 
-- Code Blocks: Use triple backticks for code snippets.
+- **Code Blocks:** Use triple backticks for code snippets.
 
 #### Example:
 
