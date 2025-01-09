@@ -1,4 +1,4 @@
-## Overview
+## Introduction
 Microsoft Excel is a spreadsheet software that is used to calculate, analyze, and maintain data in the form of tables.
 This section describes the steps to apply the table borders.
 
@@ -9,11 +9,11 @@ This section describes the steps to apply the table borders.
    <img src=https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Borders%20arrow%20in%20ribbon.png width=200>
 
    It gives you various border options to choose from.
-1. Click your desired option.
-   Borders will appear on the table.
+1. Choose the border.
+   Borders appear on the table.
    Note: You can use the last selected border type by just clicking on the Borders button.
 
-## Result
+## Conclusion
 Following the above steps will result in a table with the borders of your choice.
 
 ## Example
