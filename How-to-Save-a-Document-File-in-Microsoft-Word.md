@@ -18,12 +18,12 @@ Edit your document as needed. Add text, images, charts, or any other content you
 Once you’re satisfied with your document, it’s time to save it. To save it, follow these steps:
 
 a. Click on the “File” tab located in the top-left corner of the screen. This will open the File menu.
-From the File menu, select “Save As” or “Save” if you are saving the document for the first time.
-If you select “Save As,” a dialog box will appear. If you select “Save,” you will be prompted to choose a location and name for your document.
+From the File menu, select Save As or Save if you are saving the document for the first time.
+If you select Save As, a dialog box appears. If you select Save, you will be prompted to choose a location and name for your document.
 
 b. Choose the location where you want to save your document. This could be your computer’s hard drive, an external storage device, or a cloud storage service like OneDrive or Google Drive.
 
-c. Enter a name for your document in the “File name” field. Choose a name that is descriptive and easy to remember.
+c. Enter a name for your document in the File name field. Choose a name that is descriptive and easy to remember.
 
 d. Select the file format you want to save your document in. The default format is usually “.docx,” which is compatible with most versions of Microsoft Word. However, you can also choose other formats such as “.pdf” or “.doc” depending on your needs.
 Once you’ve selected the location, name, and format for your document, click “Save” to save your document.
