@@ -23,12 +23,12 @@ b. Choose the location where you want to save your document. This could be your 
 
 c. Enter a name for your document in the File name field. Choose a name that is descriptive and easy to remember.
 
-d. Select the file format you want to save your document in. The default format is usually “.docx,” which is compatible with most versions of Microsoft Word. However, you can also choose other formats such as “.pdf” or “.doc” depending on your needs.
+d. Select the file format you want to save your document in. The default format is usually .docx, which is compatible with most versions of Microsoft Word. However, you can also choose other formats such as .pdf or .doc depending on your needs.
 Once you’ve selected the location, name, and format for your document, click “Save” to save your document.
 
 ### Step 4: Confirm Your Document is Saved
 
-After clicking “Save,” Microsoft Word will save your document to the location you specified. To confirm that your document has been saved successfully, look for the document’s name in the title bar at the top of the Word window. You should also see a message indicating that the document has been saved.
+After clicking Save, Microsoft Word will save your document to the location you specified. To confirm that your document has been saved successfully, look for the document’s name in the title bar at the top of the Word window. You should also see a message indicating that the document has been saved.
 
 ### Step 5: Close Microsoft Word
 
