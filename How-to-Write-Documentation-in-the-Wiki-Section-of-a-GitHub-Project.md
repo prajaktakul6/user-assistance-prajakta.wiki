@@ -53,9 +53,9 @@ Example:
 - **Links:** Create hyperlinks using [link text](URL).
 
 #### Example:
-
+```
 [Visit GitHub](https://github.com)
-
+```
 - **Code Blocks:** Use triple backticks for code snippets.
 
 #### Example:
