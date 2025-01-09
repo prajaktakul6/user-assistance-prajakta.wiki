@@ -13,23 +13,23 @@
 
 ### Step 1: Access the Wiki Section
 
-a. Navigate to the GitHub repository.
+&nbsp;&nbsp;&nbsp;a. Navigate to the GitHub repository.
 
-b. Click on the Wiki tab in the navigation bar.
+&nbsp;&nbsp;&nbsp;b. Click on the Wiki tab in the navigation bar.
 
-c. If the Wiki tab is not visible, ensure the repository owner has enabled it.
+&nbsp;&nbsp;&nbsp;c. If the Wiki tab is not visible, ensure the repository owner has enabled it.
 
 ### Step 2: Create a New Page
 
-a. Click New Page to start creating content.
+&nbsp;&nbsp;&nbsp;a. Click New Page to start creating content.
 
-b. Enter a descriptive Page Title that reflects the content of the page.
+&nbsp;&nbsp;&nbsp;b. Enter a descriptive Page Title that reflects the content of the page.
 
-c. Write your documentation using Markdown in the text editor.
+&nbsp;&nbsp;&nbsp;c. Write your documentation using Markdown in the text editor.
 
 ### Step 3: Format Content Using Markdown
 
-a. Use the following Markdown syntax for common formatting needs:
+&nbsp;&nbsp;&nbsp;a. Use the following Markdown syntax for common formatting needs:
 
  - Headings: Use `#` for top-level headings and additional `#` for subheadings.
 
@@ -67,9 +67,9 @@ def example_function():
 
 ### Step 4: Save and Preview the Page
 
-a. Click Save Page to publish your content.
+&nbsp;&nbsp;&nbsp;a. Click Save Page to publish your content.
 
-b. Use the Preview button to check formatting before saving, ensuring the page appears as intended.
+&nbsp;&nbsp;&nbsp;b. Use the Preview button to check formatting before saving, ensuring the page appears as intended.
 
 ### Step 5: Organize Pages
 
