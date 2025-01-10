@@ -26,7 +26,7 @@ The Calculator app on the iPhone is a versatile tool for performing basic and sc
 1. Open the Calculator app.
 2. Use the on-screen numeric keypad to input numbers.
 
-<img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Screen%20Shot%202022-01-24%20at%209.21.25%20PM.png width="200">
+   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Screen%20Shot%202022-01-24%20at%209.21.25%20PM.png width="200">
 
 3. Tap the operation buttons for addition (+), subtraction (-), multiplication (×), or division (÷).
 4. Tap the **= (equals)** button to display the result.
