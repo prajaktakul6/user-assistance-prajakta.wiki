@@ -38,7 +38,7 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
 
 10. Review and Place Your Order:<br>
     a. Review your order details, including the shipping address and payment method.<br>
-    b. If everything looks correct, click Place your order.
+    b. If everything looks correct, click **Place your order**.
 
 11. Confirmation:<br>
     You’ll receive an order confirmation on the screen and via email. Amazon will send you updates on the status of your shipment. <br>
