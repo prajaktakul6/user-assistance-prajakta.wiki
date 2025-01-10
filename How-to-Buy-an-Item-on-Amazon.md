@@ -3,7 +3,9 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
 1. Sign In/Create an Account:<br>
    a. Go to [Amazon’s website](https://www.amazon.com/).<br>
    b. Click the **Sign in** button at the top right if you already have an account. Enter your email ID and password.<br>
-   c. If you don’t have an account, click **Create your Amazon account** and follow the prompts to set up one.<br>
+   c. If you don’t have an account, click **Create your Amazon account** and follow the prompts to set up one.
+      
+      <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Amazon_Sign_in_or_create_account.png width=400>
 
 2. Search for the Item:<br>
    a. Use the search bar at the top of the page to type in the name of the item you want to purchase.<br>
