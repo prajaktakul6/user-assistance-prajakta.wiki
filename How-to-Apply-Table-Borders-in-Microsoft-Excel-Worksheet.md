@@ -4,8 +4,7 @@
 
 ## Introduction
 The Calculator app on the iPhone is a versatile tool for performing basic and scientific calculations. This guide walks you through its key features, from simple arithmetic to advanced functions.
-
-**Audience:** iPhone users of all levels.  
+ 
 **Goal:** Help users efficiently use the Calculator app for various mathematical operations.
 
 ---
