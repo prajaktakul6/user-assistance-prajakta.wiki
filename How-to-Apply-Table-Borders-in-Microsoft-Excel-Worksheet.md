@@ -21,7 +21,9 @@ Adding table borders in Microsoft Excel improves the readability and structure o
 ### Step 2: Access the Borders Tool
 1. Go to the **Home** tab in the Excel ribbon.
 2. Locate the **Font** group.
-3. Click on the **Borders** icon (a square grid symbol) to open the dropdown menu.
+3. Click the **Borders** icon (a square grid symbol) to open the dropdown menu.
+
+   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Excel-borders.png width=400>
 
 ### Step 3: Choose a Border Style
 1. Select the desired border option from the dropdown menu, such as:
