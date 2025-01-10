@@ -13,50 +13,50 @@ Adding table borders in Microsoft Excel improves the readability and structure o
 
 ## Steps to Apply Table Borders
 
-### Step 1: Select the Range of Cells
-1. Open your Excel workbook.
-2. Highlight the range of cells you want to add borders to by clicking and dragging your cursor over them.
+1. Select the Range of Cells
+ a. Open your Excel workbook.
+ b. Highlight the range of cells you want to add borders to by clicking and dragging your cursor over them.
 
-### Step 2: Access the Borders Tool
-1. Go to the **Home** tab in the Excel ribbon.
-2. Locate the **Font** group.
-3. Click the **Borders** icon (a square grid symbol) to open the dropdown menu.
+2. Access the Borders Tool
+ a. Go to the **Home** tab in the Excel ribbon.
+ b. Locate the **Font** group.
+ c. Click the **Borders** icon (a square grid symbol) to open the dropdown menu.
 
 <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/All%20Borders%20Excel.png width=200>
 
-### Step 3: Choose a Border Style
-1. Select the desired border option from the dropdown menu, such as:
+3. Choose a Border Style
+ a. Select the desired border option from the dropdown menu, such as:
    - Bottom Border
    - Top Border
    - All Borders
    - Thick Outside Borders
-2. To customize the border style, click **More Borders** at the bottom of the dropdown menu.
+ b. To customize the border style, click **More Borders** at the bottom of the dropdown menu.
 
-### Step 4: Customize Borders (Optional)
-1. In the **Format Cells** dialog box that appears:
+4. Customize Borders (Optional)
+ a. In the **Format Cells** dialog box that appears:
    - Choose a line style from the **Style** section.
    - Pick a color for your border from the **Color** dropdown.
-2. Apply borders to specific parts of the range (e.g., top, bottom, left, right) by clicking the corresponding buttons in the **Border** section.
-3. Click **OK** to apply the settings.
+ b. Apply borders to specific parts of the range (e.g., top, bottom, left, right) by clicking the corresponding buttons in the **Border** section.
+ c. Click **OK** to apply the settings.
 
-### Step 5: Review Your Table Borders
-1. Check the selected range to ensure the borders are applied as desired.
-2. Make adjustments if necessary by re-accessing the **Borders** tool or the **Format Cells** dialog box.
+5. Review Your Table Borders
+ a. Check the selected range to ensure the borders are applied as desired.
+ b. Make adjustments if necessary by re-accessing the **Borders** tool or the **Format Cells** dialog box.
 
 ---
 
-## 4. Tips for Effective Table Borders
+## Tips for Effective Table Borders
 - Use **light colors** for subtle borders or **thicker lines** for emphasis.
 - Apply **outer borders** for tables and **inner borders** for separating columns and rows.
 - Avoid excessive use of borders to maintain a clean and professional appearance.
 
 ---
 
-## 5. Troubleshooting
+## Troubleshooting
 - **Borders Not Showing:** Ensure the selected range of cells is not hidden or merged incorrectly.
 - **Borders Not Printing:** Go to **File > Print > Page Setup**, and check the box for "Print Gridlines" or ensure your custom borders are set to print.
 
 ---
 
-## 6. Conclusion
+## Conclusion
 Table borders enhance the structure and clarity of your Excel worksheets, making data presentation more effective. By following these steps, you can easily apply and customize borders to suit your needs.
