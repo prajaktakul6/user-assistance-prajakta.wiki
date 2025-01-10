@@ -35,8 +35,14 @@ Adding table borders in Microsoft Excel improves the readability and structure o
 
 ### Step 4: Customize Borders (Optional)
 1. In the **Format Cells** dialog box that appears:
+
+   <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Fomat-cells.png width=400>
+
    - Choose a line style from the **Style** section.
    - Pick a color for your border from the **Color** dropdown.
+
+     <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/cell-border-color.png width=400>
+
 2. Apply borders to specific parts of the range (e.g., top, bottom, left, right) by clicking the corresponding buttons in the **Border** section.
 3. Click **OK** to apply the settings.
 
