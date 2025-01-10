@@ -26,10 +26,10 @@ Adding table borders in Microsoft Excel improves the readability and structure o
 
 ### Step 3: Choose a Border Style
 1. Select the desired border option from the dropdown menu, such as:
-   - **Bottom Border**
-   - **Top Border**
-   - **All Borders**
-   - **Thick Outside Borders**
+   - Bottom Border
+   - Top Border
+   - All Borders
+   - Thick Outside Borders
 2. To customize the border style, click **More Borders** at the bottom of the dropdown menu.
 
 ### Step 4: Customize Borders (Optional)
