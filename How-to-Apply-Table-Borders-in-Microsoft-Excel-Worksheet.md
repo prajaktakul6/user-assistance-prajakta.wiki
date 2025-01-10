@@ -1,62 +1,64 @@
+# How to Use the Calculator App on the iPhone
+
+---
+
 ## Introduction
-Adding table borders in Microsoft Excel improves the readability and structure of your data. This guide walks you through the steps to apply and customize table borders in an Excel worksheet.
+The Calculator app on the iPhone is a versatile tool for performing basic and scientific calculations. This guide walks you through its key features, from simple arithmetic to advanced functions.
 
-**Goal:** Learn how to apply table borders to enhance the visual appeal and clarity of your Excel worksheets.
-
----
-
-## Prerequisites
-- Microsoft Excel installed on your computer.
-- A basic understanding of Excel navigation and formatting tools.
+**Audience:** iPhone users of all levels.  
+**Goal:** Help users efficiently use the Calculator app for various mathematical operations.
 
 ---
 
-## Steps to Apply Table Borders
+## Accessing the Calculator App
 
-1. Select the Range of Cells
- a. Open your Excel workbook.
- b. Highlight the range of cells you want to add borders to by clicking and dragging your cursor over them.
+### Method 1: Home Screen
+1. Locate the **Calculator** app icon on your home screen or in a folder.
+2. Tap the icon to open the app.
 
-2. Access the Borders Tool
- a. Go to the **Home** tab in the Excel ribbon.
- b. Locate the **Font** group.
- c. Click the **Borders** icon (a square grid symbol) to open the dropdown menu.
-
-<img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/All%20Borders%20Excel.png width=200>
-
-3. Choose a Border Style
- a. Select the desired border option from the dropdown menu, such as:
-   - Bottom Border
-   - Top Border
-   - All Borders
-   - Thick Outside Borders
- b. To customize the border style, click **More Borders** at the bottom of the dropdown menu.
-
-4. Customize Borders (Optional)
- a. In the **Format Cells** dialog box that appears:
-   - Choose a line style from the **Style** section.
-   - Pick a color for your border from the **Color** dropdown.
- b. Apply borders to specific parts of the range (e.g., top, bottom, left, right) by clicking the corresponding buttons in the **Border** section.
- c. Click **OK** to apply the settings.
-
-5. Review Your Table Borders
- a. Check the selected range to ensure the borders are applied as desired.
- b. Make adjustments if necessary by re-accessing the **Borders** tool or the **Format Cells** dialog box.
+### Method 2: Control Center
+1. Swipe down from the top-right corner of the screen (or swipe up from the bottom edge on older models).
+2. Tap the **Calculator** icon to launch the app.
 
 ---
 
-## Tips for Effective Table Borders
-- Use **light colors** for subtle borders or **thicker lines** for emphasis.
-- Apply **outer borders** for tables and **inner borders** for separating columns and rows.
-- Avoid excessive use of borders to maintain a clean and professional appearance.
+## Performing Basic Calculations
+1. Open the Calculator app.
+2. Use the on-screen numeric keypad to input numbers.
+
+<img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Screen%20Shot%202022-01-24%20at%209.21.25%20PM.png width="200">
+
+3. Tap the operation buttons for addition (+), subtraction (-), multiplication (×), or division (÷).
+4. Tap the **= (equals)** button to display the result.
+5. Use the **C (Clear)** button to reset the calculation.
+
+---
+
+## Accessing Scientific Calculator Mode
+1. Rotate your iPhone to **landscape orientation** while the Calculator app is open.
+2. The interface expands to display scientific functions such as:
+
+   - Trigonometric functions: **sin**, **cos**, **tan**
+   - Logarithmic functions: **log**, **ln**
+   - Exponents and roots: **x²**, **x³**, **√x**
+3. Use these functions by tapping the respective buttons.
+
+---
+
+## Additional Tips
+- **Copy and Paste:** Long-press on the display to copy the result or paste a value.
+- **Delete Digits:** Swipe left or right on the displayed number to delete the last digit.
+- **Memory Functions:** Use the **M+**, **M-**, **MR**, and **MC** buttons in scientific mode to store and recall numbers.
 
 ---
 
 ## Troubleshooting
-- **Borders Not Showing:** Ensure the selected range of cells is not hidden or merged incorrectly.
-- **Borders Not Printing:** Go to **File > Print > Page Setup**, and check the box for "Print Gridlines" or ensure your custom borders are set to print.
+- **App Missing:** If the Calculator app is not visible, you can reinstall it from the App Store.
+- **Scientific Mode Not Appearing:** Ensure your screen rotation is not locked in the Control Center.
 
 ---
 
 ## Conclusion
-Table borders enhance the structure and clarity of your Excel worksheets, making data presentation more effective. By following these steps, you can easily apply and customize borders to suit your needs.
+The iPhone's Calculator app is a handy tool for quick calculations and more complex mathematical tasks. By understanding its features, you can leverage it for daily needs and advanced operations alike.
+
+---
