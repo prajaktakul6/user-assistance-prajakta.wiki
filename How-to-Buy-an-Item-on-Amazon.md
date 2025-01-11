@@ -22,11 +22,14 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
    b. Click the **Add to Cart** button. If you want to purchase it immediately, click **Buy Now** instead.
 
 5.  View Cart and Proceed to Checkout:<br>
-    a. If you click **Add to Cart**, go to your cart by clicking the cart icon at the top right corner of the page.<br>
+    a. If you click **Add to Cart**, go to your cart by clicking the cart icon at the top right corner of the page.<be>
+
+       <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/cart-items.png width=400>
+
     b. Review your items and click on Proceed to checkout.
 
 7. Enter Shipping Information:<br>
-   If this is your first purchase, you’ll need to enter your shipping address. If you’ve ordered before, you can select a saved address.
+   If this is your first purchase, you'll need to enter your shipping address. If you’ve ordered before, you can select a saved address.
 
 8. Choose a Shipping Method:<br>
    a. Select the shipping option you'd prefer (e.g., standard, expedited). Amazon often provides estimated delivery times for each option.
@@ -41,5 +44,4 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
     b. If everything looks correct, click **Place your order**.
 
 11. Confirmation:<br>
-    You’ll receive an order confirmation on the screen and via email. Amazon will send you updates on the status of your shipment. <br>
-    If you encounter any issues or have specific questions about the item, Amazon’s customer service is available to assist you.
+    You’ll receive an order confirmation on the screen and via email. Amazon will send you updates on the status of your shipment.
