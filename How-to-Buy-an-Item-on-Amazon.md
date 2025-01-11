@@ -1,4 +1,4 @@
-Amazon allows you to order items and get them delivered to your doorsteps by just following a simple process. This step-by-step guide walks you through the steps to order an item on Amazon.
+Amazon allows you to order items and get them delivered to your doorsteps by just following a simple process. This support guide walks you through the steps to order an item on Amazon.
 
 1. Sign In/Create an Account:<br>
    a. Go to [Amazon’s website](https://www.amazon.com/).<br>
@@ -29,15 +29,15 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
     b. Review your items and click on Proceed to checkout.
 
 7. Enter Shipping Information:<br>
-   If this is your first purchase, you'll need to enter your shipping address. If you’ve ordered before, you can select a saved address.
+   If this is your first purchase, enter your shipping address. If you’ve ordered before, you can select a saved address.
 
 8. Choose a Shipping Method:<br>
-   a. Select the shipping option you'd prefer (e.g., standard, expedited). Amazon often provides estimated delivery times for each option.
+   a. Select the shipping option (e.g., standard, expedited). Amazon often provides estimated delivery times for each option.
 
 9. Enter Payment Information:<br>
    a. Provide your payment details. <br>
       You can use a credit/debit card or other payment methods accepted by Amazon.
-      You might also have the option to use Amazon gift cards or store credit.
+      You can also use Amazon gift cards or store credit.
 
 10. Review and Place Your Order:<br>
     a. Review your order details, including the shipping address and payment method.<br>
