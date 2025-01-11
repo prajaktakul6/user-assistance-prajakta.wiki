@@ -24,7 +24,7 @@ Amazon allows you to order items and get them delivered to your doorsteps by jus
 5.  View Cart and Proceed to Checkout:<br>
     a. If you click **Add to Cart**, go to your cart by clicking the cart icon at the top right corner of the page.<be>
 
-       <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/cart-items.png width=200>
+       <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/cart-items.png width=100>
 
     b. Review your items and click on Proceed to checkout.
 
