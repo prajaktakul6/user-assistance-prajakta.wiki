@@ -102,18 +102,5 @@ For advanced users, the Galaxy Watch offers additional metrics:
 
 ---
 
-## Screenshots
-
-### Setting Goals
-![Screenshot: Set a Goal page with example targets selected](placeholder-image-link)
-
-### Activity Tracking
-![Screenshot: Activity overview page showing heart rate graph and calorie burn details](placeholder-image-link)
-
-### Sleep Patterns
-![Screenshot: Sleep tracking graph](placeholder-image-link)
-
----
-
 ## Conclusion
 Your Samsung Galaxy Watch and Samsung Health app provide a comprehensive suite of tools to improve your health and wellness. From fitness tracking to stress management, these features empower you to live a healthier, more active life.
