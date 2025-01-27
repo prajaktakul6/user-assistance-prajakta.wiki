@@ -48,7 +48,7 @@ Tesla’s mobile app offers convenient control over vehicle charging, enabling u
 
 &nbsp;&nbsp;&nbsp;b. Tap Stop Charging in emergencies or pause charging remotely.
 
-4. Troubleshooting Tips
+## Troubleshooting Tips
 
 **App Connectivity Issues:** Ensure your smartphone has internet access and the vehicle is within cellular coverage.
 
