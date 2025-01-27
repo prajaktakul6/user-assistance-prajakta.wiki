@@ -2,7 +2,7 @@
 
 Tesla’s mobile app offers convenient control over vehicle charging, enabling users to monitor and adjust charging settings remotely. This guide explains how to configure charging preferences and optimize charging for cost savings and battery longevity.
 
-**Audience***: Tesla vehicle owners and technicians assisting users with app-related charging issues.
+**Audience**: Tesla vehicle owners and technicians assisting users with app-related charging issues.
 
 **Goal**: Enable users to maximize their charging efficiency using the Tesla mobile app.
 
