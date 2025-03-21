@@ -4,8 +4,7 @@ This installation guide walks you through how to install Wiki.
 - A GitHub account
 - A repository to add a wiki
 
->### Note:
->- Only repo collaborators can edit the wiki.
+>### Note:Only repo collaborators can edit the wiki.
 
 ## Creating First Page
 1. Go to your GitHub repo.
