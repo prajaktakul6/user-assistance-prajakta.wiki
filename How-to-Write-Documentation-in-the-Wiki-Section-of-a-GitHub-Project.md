@@ -69,13 +69,13 @@
 
 - Link related pages using hyperlinks for easy navigation.
 
-### Example:
+#### Example:
 
 [Next: Installation Guide](Installation-Guide)
 
 - Create an index page listing all major sections for quick access.
 
-### Example:
+#### Example:
 ```
 # Table of Contents
 - [Overview](Overview)
