@@ -7,21 +7,9 @@ The Calculator app on the iPhone is a versatile tool for performing basic and sc
 
 ## Accessing the Calculator App
 
-### Method 1: Home Screen
-
 1. Locate the **Calculator** app icon on your home screen or in a folder.
 2. Tap the icon to open the app.
-
-### Method 2: Control Center
-
-1. Swipe down from the top-right corner of the screen (or swipe up from the bottom edge on older models).
-2. Tap the **Calculator** icon to launch the app.
-
----
-
-## Performing Basic Calculations
-1. Open the Calculator app.
-2. Use the on-screen numeric keypad to input numbers.<be>
+3. Use the on-screen numeric keypad to input numbers.<be>
 
    <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Screen%20Shot%202022-01-24%20at%209.21.25%20PM.png width="200">
 
@@ -32,6 +20,7 @@ The Calculator app on the iPhone is a versatile tool for performing basic and sc
 ---
 
 ## Accessing Scientific Calculator Mode
+
 1. Rotate your iPhone to **landscape orientation** while the Calculator app is open.
 2. The interface will expand to display scientific functions such as:
 
