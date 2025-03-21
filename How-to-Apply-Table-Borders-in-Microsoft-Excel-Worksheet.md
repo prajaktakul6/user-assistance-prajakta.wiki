@@ -31,6 +31,7 @@ Adding table borders in Microsoft Excel improves the readability and structure o
    <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Fomat-cells.png width=400>
 
    a. Choose a line style from the **Line Style** section.
+
    b. Pick a color for your border from the **Line Color** dropdown.
 
      <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/cell-border-color.png width=400>
