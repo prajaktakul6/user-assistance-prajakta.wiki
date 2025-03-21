@@ -26,7 +26,7 @@
 
  - **Headings:** Use `#` for top-level headings and additional `#` for subheadings.
 
-   Example:
+   **Example:**
    ```
    # Main Heading
    ## Subheading
@@ -35,7 +35,7 @@
 
  - **Lists:** Use `-` for bullet points or numbers for ordered lists.
 
-   Example:
+   **Example:**
    ```
    - Item 1
    - Item 2
@@ -45,14 +45,14 @@
 
  - **Links:** Create hyperlinks using [link text](URL).
 
-   Example:
+   **Example:**
    ```
    [Visit GitHub](https://github.com)
    ```
  
 - **Code Blocks:** Use triple backticks for code snippets.
 
-  Example:
+  **Example:**
 
    ```
    def example_function():
@@ -69,19 +69,19 @@
 
 - Link related pages using hyperlinks for easy navigation.
 
-#### Example:
+  **Example:**
 
-[Next: Installation Guide](Installation-Guide)
+  [Next: Installation Guide](Installation-Guide)
 
 - Create an index page listing all major sections for quick access.
 
-#### Example:
-```
-# Table of Contents
-- [Overview](Overview)
-- [Installation Guide](Installation-Guide)
-- [API Reference](API-Reference)
-```
+  **Example:**
+  ```
+   # Table of Contents
+   - [Overview](Overview)
+   - [Installation Guide](Installation-Guide)
+   - [API Reference](API-Reference)
+  ```
 
 ## Best Practices
 
