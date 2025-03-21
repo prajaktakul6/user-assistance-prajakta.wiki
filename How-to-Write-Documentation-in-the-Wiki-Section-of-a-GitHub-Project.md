@@ -6,7 +6,7 @@
    - A basic understanding of Markdown syntax for formatting content.
    - Access to the repository’s Wiki section (enabled by the repository owner)
 
-## Creating and Managing Documentation
+## Creating Documentation
 
 1. Navigate to the GitHub repository.
 
@@ -20,7 +20,7 @@
 
 6. Write your documentation using Markdown in the text editor.
 
-### Formatting Content Using Markdown
+## Formatting Content Using Markdown
 
 1. Use the following Markdown syntax for common formatting needs:
 
@@ -59,23 +59,23 @@
       print("Hello, World!")
    ```
 
-### Saving the Page
+## Saving the Page
 
 1. Click Save Page to publish your content.
 
 2. Use the Preview button to check formatting before saving, ensuring the page appears as intended.
 
-### Linking Pages
+## Linking Pages
 
-- Link-related pages using hyperlinks for easy navigation.
+- Link related pages using hyperlinks for easy navigation.
 
-#### Example:
+### Example:
 
 [Next: Installation Guide](Installation-Guide)
 
 - Create an index page listing all major sections for quick access.
 
-#### Example:
+### Example:
 ```
 # Table of Contents
 - [Overview](Overview)
