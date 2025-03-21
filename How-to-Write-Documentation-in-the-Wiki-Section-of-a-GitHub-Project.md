@@ -1,35 +1,28 @@
 ## Introduction
    GitHub is a leading web-based hosting service for version control for your development code and documentation. GitHub’s Wiki feature provides a dedicated space for creating comprehensive project documentation. This guide outlines the steps for writing, formatting, and managing content in the Wiki section of a GitHub project.
 
-## Goal
-   Empower users to create well-structured and easily navigable documentation in a GitHub Wiki.
-
 ## Prerequisites
    - A GitHub account with a collaborator or higher permissions for the repository.
    - A basic understanding of Markdown syntax for formatting content.
    - Access to the repository’s Wiki section (enabled by the repository owner)
 
-## Steps to Create and Manage Documentation
+## Creating and Managing Documentation
 
-### Step 1: Access the Wiki Section
+1. Navigate to the GitHub repository.
 
-&nbsp;&nbsp;&nbsp;a. Navigate to the GitHub repository.
+2. Click on the Wiki tab in the navigation bar.
 
-&nbsp;&nbsp;&nbsp;b. Click on the Wiki tab in the navigation bar.
+3. If the Wiki tab is not visible, ensure the repository owner has enabled it.
 
-&nbsp;&nbsp;&nbsp;c. If the Wiki tab is not visible, ensure the repository owner has enabled it.
+4. Click New Page to start creating content.
 
-### Step 2: Create a New Page
+5. Enter a descriptive Page Title that reflects the content of the page.
 
-&nbsp;&nbsp;&nbsp;a. Click New Page to start creating content.
+6. Write your documentation using Markdown in the text editor.
 
-&nbsp;&nbsp;&nbsp;b. Enter a descriptive Page Title that reflects the content of the page.
+### Formatting Content Using Markdown
 
-&nbsp;&nbsp;&nbsp;c. Write your documentation using Markdown in the text editor.
-
-### Step 3: Format Content Using Markdown
-
-&nbsp;&nbsp;a. Use the following Markdown syntax for common formatting needs:
+1. Use the following Markdown syntax for common formatting needs:
 
  - **Headings:** Use `#` for top-level headings and additional `#` for subheadings.
 
@@ -66,13 +59,13 @@
       print("Hello, World!")
    ```
 
-### Step 4: Save and Preview the Page
+### Saving the Page
 
-&nbsp;&nbsp;&nbsp;a. Click Save Page to publish your content.
+1. Click Save Page to publish your content.
 
-&nbsp;&nbsp;&nbsp;b. Use the Preview button to check formatting before saving, ensuring the page appears as intended.
+2. Use the Preview button to check formatting before saving, ensuring the page appears as intended.
 
-### Step 5: Organize Pages
+### Linking Pages
 
 - Link-related pages using hyperlinks for easy navigation.
 
