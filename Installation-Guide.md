@@ -1,3 +1,5 @@
+This installation guide walks you through how to install Wiki.
+
 ## Prerequisites
 - A GitHub account
 - A repository to add a wiki
