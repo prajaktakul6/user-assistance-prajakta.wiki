@@ -41,13 +41,6 @@ Adding table borders in Microsoft Excel improves the readability and structure o
 
 ---
 
-## Tips for Effective Table Borders
-- Use **light colors** for subtle borders or **thicker lines** for emphasis.
-- Apply **outer borders** for tables and **inner borders** for separating columns and rows.
-- Avoid excessive use of borders to maintain a clean and professional appearance.
-
----
-
 ## Troubleshooting
 - **Borders Not Showing:** Ensure the selected range of cells is not hidden or merged incorrectly.
 - **Borders Not Printing:** Go to **File > Print > Page Setup**, and check the box for "Print Gridlines" or ensure your custom borders are set to print.
