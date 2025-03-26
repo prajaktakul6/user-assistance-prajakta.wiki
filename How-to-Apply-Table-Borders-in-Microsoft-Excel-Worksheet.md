@@ -1,6 +1,6 @@
 ## Introduction
 
-Adding table borders in Microsoft Excel improves the readability and structure of your data. This guide walks you through the steps to apply and customize table borders in an Excel worksheet.
+Adding table borders in Microsoft Excel improves the readability and structure of your data. This support guide walks you through the steps on how to apply and customize table borders in an Excel worksheet.
 
 ---
 
