@@ -43,7 +43,6 @@ Adding table borders in Microsoft Excel improves the readability and structure o
 
 ## Troubleshooting
 - **Borders Not Showing:** Ensure the selected range of cells is not hidden or merged incorrectly.
-- **Borders Not Printing:** Go to **File > Print > Page Setup**, and select "Print Gridlines" or ensure your custom borders are set to print.
 
 ---
 
