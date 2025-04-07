@@ -1,4 +1,4 @@
-## Overview
+## Introduction
    Microsoft Office provides a feature for importing the desired template of your brand and copying the styles from the template to the 
    documents or vice versa.
    In this section, you will find the steps on how to import the Brochure template into a Word document and copy the styles. 
