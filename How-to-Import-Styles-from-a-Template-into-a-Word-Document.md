@@ -25,7 +25,7 @@
    
    <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp5.png width=500>
 
-1. Select **one or more styles** and click **Copy** button.
+1. Select one or more styles and click **Copy** button.
    
    <img src = https://github.com/prajaktakul6/user-assistance-prajakta/blob/main/Importing_Temp6.png width=500>
 
