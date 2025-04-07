@@ -36,5 +36,5 @@
    The selected styles are added to the document and will be available to new documents made using that template.
 
 ## Result
-   After following the instructions shown in the "Steps" section, you will be able to import any required template and copy the 
+   After following the instructions shown in the [Steps](#steps) section, you will be able to import any required template and copy the 
    styles into the Word document.
